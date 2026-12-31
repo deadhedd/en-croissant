@@ -1,6 +1,6 @@
 # En Croissant contribution backlog
 
-Updated 2026-12-30 (Pacific time).
+Updated 2026-12-31 (Pacific time).
 
 ## Goal
 
@@ -21,6 +21,7 @@ Contribute small, independently useful improvements to En Croissant that support
 
 | Priority | Candidate | Status / next step |
 | --- | --- | --- |
+| 0 | Chess.com Daily-game incremental sync | Confirmed by user: 232/238 displayed and completed Daily games absent. Upstream [#1059](https://github.com/franciscoBSalgueiro/en-croissant/issues/1059), duplicate [#1075](https://github.com/franciscoBSalgueiro/en-croissant/issues/1075). Repair before feature work. [Fix design](https://github.com/deadhedd/en-croissant/blob/fix/chesscom-daily-sync/DAILY-SYNC-FIX.md). |
 | 1 | Annotation font colors | Confirmed first-session friction: distinguish unaided self-analysis from engine-assisted analysis, including within a single move comment. Related upstream [#282](https://github.com/franciscoBSalgueiro/en-croissant/issues/282). Scope and acceptance criteria below; discuss with maintainer before implementing. |
 | 1 (follow-up) | Manual self-analysis workflow | Discovery. Continue using the current app to review completed games without engine hints and identify further workflow gaps. |
 | 2 | Categorize recurring mistakes | Discovery. Explore user-authored error categories and later filtering; avoid changing existing PGN semantics or replacing personal analysis with engine judgments. |
