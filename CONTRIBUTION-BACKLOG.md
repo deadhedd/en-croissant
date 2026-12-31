@@ -1,0 +1,54 @@
+# En Croissant contribution backlog
+
+Updated 2026-12-30 (Pacific time).
+
+## Goal
+
+Contribute small, independently useful improvements to En Croissant that support deliberate chess study and manual game analysis. Favor upstream contributions over a long-lived divergent fork.
+
+## Repository workflow
+
+- Upstream: [franciscoBSalgueiro/en-croissant](https://github.com/franciscoBSalgueiro/en-croissant).
+- Fork: [deadhedd/en-croissant](https://github.com/deadhedd/en-croissant).
+- Starting upstream commit: `2da2fc53b38d4f969f68309bbc09f9fcf374040d`. Fork and upstream master were identical upon verification.
+- Keep `master` aligned with upstream. This planning branch is not intended for an upstream PR.
+- Branch each contribution from a freshly synchronized `master`; do not base feature branches on the planning branch.
+- Review [upstream contribution guidelines](https://github.com/franciscoBSalgueiro/en-croissant/blob/master/CONTRIBUTING.md), search for duplicate issues and PRs, and discuss scope with maintainers before significant implementation.
+- Build, test, format, lint, and update translations as required by upstream. Submit small, focused PRs after review. Do not describe untested work as verified.
+- Recheck upstream status before starting any backlog item.
+
+## Candidate backlog
+
+| Priority | Candidate | Status / next step |
+| --- | --- | --- |
+| 1 | Manual self-analysis workflow | Discovery. Use the current app to review completed games without engine hints; evaluate existing comment, variation, saving, and export workflows. Identify an actual gap before proposing changes. |
+| 2 | Categorize recurring mistakes | Discovery. Explore user-authored error categories and later filtering; avoid changing existing PGN semantics or replacing personal analysis with engine judgments. |
+| 3 | Personal-game puzzles | Existing requests [#432](https://github.com/franciscoBSalgueiro/en-croissant/issues/432), [#686](https://github.com/franciscoBSalgueiro/en-croissant/issues/686). Check active PRs and align with maintainers before implementation. |
+| 4 | Woodpecker-style repeated puzzle sets | Existing request [#453](https://github.com/franciscoBSalgueiro/en-croissant/issues/453). Evaluate existing puzzle training and any current work before proposing fixed-set repeat cycles. |
+| Watch | Pawn structure similarity search | Existing [#960](https://github.com/franciscoBSalgueiro/en-croissant/issues/960), open unmerged [PR #1044](https://github.com/franciscoBSalgueiro/en-croissant/pull/1044). Avoid duplicate implementation. |
+| Watch | Strategic motif classification and position insights | Existing [#961](https://github.com/franciscoBSalgueiro/en-croissant/issues/961), [#963](https://github.com/franciscoBSalgueiro/en-croissant/issues/963), open unmerged [PR #1041](https://github.com/franciscoBSalgueiro/en-croissant/pull/1041). |
+| Watch | Player reports / opponent preparation | Existing [#964](https://github.com/franciscoBSalgueiro/en-croissant/issues/964), open unmerged [PR #1042](https://github.com/franciscoBSalgueiro/en-croissant/pull/1042). |
+| Watch | Model games and players by position | Existing [#959](https://github.com/franciscoBSalgueiro/en-croissant/issues/959), open unmerged [PR #1045](https://github.com/franciscoBSalgueiro/en-croissant/pull/1045). |
+
+All issue/PR states above are a point-in-time check, not a guarantee of acceptance or a complete upstream audit. No upstream issue or PR has been posted as part of this setup.
+
+## First milestone: manual review pilot
+
+Use the released application for at least a few completed games before choosing implementation scope.
+
+1. Import a completed game.
+2. With engine and evaluation hints off, annotate recollections and candidate moves.
+3. Analyze independently using branches and mark critical positions.
+4. Only afterward enable the engine to verify conclusions while retaining original notes.
+5. Save, reopen, and export the game; verify the annotations and variations survive.
+6. Record friction points, reproducible steps, and any missing capability.
+
+Potential improvement (not yet approved or confirmed necessary): a lightweight self-analysis workflow with explicit reflection, independent analysis, and verification stages; move-linked notes and a game-level lesson; optional tags for recurrent mistakes. Existing analysis and storage should be reused wherever possible. Avoid engine hints before the verification phase. Keep the first proposal narrow enough to test and review independently.
+
+## Definition of ready for first contribution
+
+- Demonstrated problem in the current application.
+- Existing issues and PRs checked.
+- Proposed scope and acceptance tests documented.
+- Maintainer feedback considered for feature work.
+- Fresh feature branch from upstream-aligned master.
